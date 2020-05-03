@@ -2,7 +2,7 @@ Welcome to the Small-Time-Survival wiki!
 
 This wiki will walk you through using our fully custom economy features.
 
-#The Stock Markets
+# The Stock Markets
 
 Small time survival has 2 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/bsh_ in-game
 
