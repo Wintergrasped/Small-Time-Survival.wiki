@@ -1,0 +1,16 @@
+Welcome to the Small-Time-Survival wiki! 
+
+This wiki will walk you through using our fully custom economy features.
+
+#The Stock Markets
+
+Small time survival has 2 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/bsh_ in-game
+
+## Player Stocks
+The PlayerStocks are essentialy the Server stock market Player Activity on the server is what effects the price of PlayerStocks.
+
+### PlayerStock Commands
+* _/psp_ - Shows the current price per share.
+* _/ps buy_ - Buys 1 share at the current price.
+* _/ps sell_ Sells 1 share at the current price.
+* _/ps bal_ Shows your PlayerStock balance and its value.
