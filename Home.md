@@ -22,4 +22,4 @@ Business stocks are a way for you to invest in other players Business. When you 
 
 * _/ps bslist_ - Lists all the Business on the server and their vital stats such as share price.
 * _/ps bsbuy [OwnerName] {Number}_ buys the specified number of shares of the specified business
-*_/ps bssell_ [OwnerName] {Number} sells the specified number of shares of the specified business. 
+* _/ps bssell [OwnerName] {Number}_ sells the specified number of shares of the specified business. 
