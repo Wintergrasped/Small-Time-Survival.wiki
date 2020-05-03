@@ -12,5 +12,5 @@ The PlayerStocks are essentialy the Server stock market Player Activity on the s
 ### PlayerStock Commands
 * _/psp_ - Shows the current price per share.
 * _/ps buy_ - Buys 1 share at the current price.
-* _/ps sell_ Sells 1 share at the current price.
-* _/ps bal_ Shows your PlayerStock balance and its value.
+* _/ps sell_ - Sells 1 share at the current price.
+* _/ps bal_ - Shows your PlayerStock balance and its value.
