@@ -1,5 +1,5 @@
 # Introduction
-We have a completely custom Business system that can be kinda Complex. to get started you will need the $100,000 to buy your business license. Once you get your business license you need to set you Industry. Your Industry sets what you business is based on.
+We have a completely custom Business system that can be kinda Complex. to get started you will need the $100,000 to buy your business license. Once you get your business license you need to set your Industry. Your Industry sets what you business is based on.
 
 ## Industries
 We currently have 3 Industries Mining, Timber and Redstone. Currently these only Effect what materials you can turn in for Business supplies.
