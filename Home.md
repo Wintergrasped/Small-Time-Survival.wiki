@@ -31,3 +31,26 @@ Business stocks are a way for you to invest in other players Business. When you 
 * /econ rst - Resets your Economy Stuffs (Like Everything money related)
 * /econ cs - Checks your Business supply level and displays stats
 * /econ si - Sets your Business Industry
+* /econ dbs <Ammount> - Turns what your holding into Business Supplies
+* /econ bw - Buys you your own World.
+* /econ hireplayer <Name> <Salary> - Hires specified player with specified salary. This allows this player to turn in supplies for your business.
+* /econ buyshop <ShopName> - Buys The Specified Shop 
+* /econ rentstop <RegionName> - Stops Renting a region
+* /econ dv - Votes for day
+* /econ nv - Votes for night
+* /econ wv - Votes for sunny weather
+* /econ bsbuy <Ammount> - Buys specified Number of shares in a players Business
+* /econ bssell <Ammount> - Sells specified number of shares of a players Business
+* /econ bal - Displays your shares and their value
+* /econ who - Tells you who made this plugin
+* /econ sv business - Buys a Business License
+* /econ sv corp - Upgrades your business license to a Corporation License
+* /econ sv hire - Hires a virtual employee
+* /econ sv fire <ID> - Fires a specified Virtual Employee
+* /econ sv employee list - Lists your Employees
+* /econ roll - Roll the dice for the price and see if you win (UpTo 50x your money)
+* /econ sell <Ammount> - Sells specified number of PlayerStocks
+* /psh - Displayes Help List for PlayerStocks
+
+
+
