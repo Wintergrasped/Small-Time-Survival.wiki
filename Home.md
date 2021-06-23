@@ -11,9 +11,9 @@ The PlayerStocks are essentialy the Server stock market Player Activity on the s
 
 ### PlayerStock Commands
 * _/psp_ - Shows the current price per share.
-* _/ps buy_ - Buys 1 share at the current price.
-* _/ps sell_ - Sells 1 share at the current price.
-* _/ps bal_ - Shows your PlayerStock balance and its value.
+* _/sr buy_ - Buys 1 share at the current price.
+* _/se sell_ - Sells 1 share at the current price.
+* _/se bal_ - Shows your PlayerStock balance and its value.
 
 ## Business Stocks
 Business stocks are a way for you to invest in other players Business. When you buy stock shares the business gets the added revenue and you get a Small cut of the Business profits.
@@ -25,31 +25,31 @@ Business stocks are a way for you to invest in other players Business. When you 
 * _/ps bssell [OwnerName] {Number}_ sells the specified number of shares of the specified business. 
 
 ### General Commands
-* /econ price - Lists prices of actions
-* /econ bslist - Lists all registered business on the server
-* /econ  cb <PlayerName> = Checks if a player has a Business License
-* /econ rst - Resets your Economy Stuffs (Like Everything money related)
-* /econ cs - Checks your Business supply level and displays stats
-* /econ si - Sets your Business Industry
-* /econ dbs <Ammount> - Turns what your holding into Business Supplies
-* /econ bw - Buys you your own World.
-* /econ hireplayer <Name> <Salary> - Hires specified player with specified salary. This allows this player to turn in supplies for your business.
-* /econ buyshop <ShopName> - Buys The Specified Shop 
-* /econ rentstop <RegionName> - Stops Renting a region
-* /econ dv - Votes for day
-* /econ nv - Votes for night
-* /econ wv - Votes for sunny weather
-* /econ bsbuy <Ammount> - Buys specified Number of shares in a players Business
-* /econ bssell <Ammount> - Sells specified number of shares of a players Business
-* /econ bal - Displays your shares and their value
-* /econ who - Tells you who made this plugin
-* /econ sv business - Buys a Business License
-* /econ sv corp - Upgrades your business license to a Corporation License
-* /econ sv hire - Hires a virtual employee
-* /econ sv fire <ID> - Fires a specified Virtual Employee
-* /econ sv employee list - Lists your Employees
-* /econ roll - Roll the dice for the price and see if you win (UpTo 50x your money)
-* /econ sell <Ammount> - Sells specified number of PlayerStocks
+* /se price - Lists prices of actions
+* se bslist - Lists all registered business on the server
+* /se  cb <PlayerName> = Checks if a player has a Business License
+* /se rst - Resets your Economy Stuffs (Like Everything money related)
+* /se cs - Checks your Business supply level and displays stats
+* /se si - Sets your Business Industry
+* /se dbs <Ammount> - Turns what your holding into Business Supplies
+* /se bw - Buys you your own World.
+* /se hireplayer <Name> <Salary> - Hires specified player with specified salary. This allows this player to turn in supplies for your business.
+* /se buyshop <ShopName> - Buys The Specified Shop 
+* /se rentstop <RegionName> - Stops Renting a region
+* /se dv - Votes for day
+* /se nv - Votes for night
+* /se wv - Votes for sunny weather
+* /se bsbuy <Ammount> - Buys specified Number of shares in a players Business
+* /se bssell <Ammount> - Sells specified number of shares of a players Business
+* /se bal - Displays your shares and their value
+* /se who - Tells you who made this plugin
+* /se sv business - Buys a Business License
+* /se sv corp - Upgrades your business license to a Corporation License
+* /se sv hire - Hires a virtual employee
+* /se sv fire <ID> - Fires a specified Virtual Employee
+* /se sv employee list - Lists your Employees
+* /se roll - Roll the dice for the price and see if you win (UpTo 50x your money)
+* /se sell <Ammount> - Sells specified number of PlayerStocks
 * /psh - Displayes Help List for PlayerStocks
 
 
