@@ -4,7 +4,7 @@ This wiki will walk you through using our fully custom economy features.
 
 # The Stock Markets
 
-Small time survival has 2 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/bsh_ in-game
+Small time survival has 4 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/psh_ in-game
 
 ## Player Stocks
 The PlayerStocks are essentialy the Server stock market Player Activity on the server is what effects the price of PlayerStocks.
@@ -20,13 +20,13 @@ Business stocks are a way for you to invest in other players Business. When you 
 
 ### Business Stock Commands
 
-* _/ps bslist_ - Lists all the Business on the server and their vital stats such as share price.
-* _/ps bsbuy [OwnerName] {Number}_ buys the specified number of shares of the specified business
-* _/ps bssell [OwnerName] {Number}_ sells the specified number of shares of the specified business. 
+* _/se bslist_ - Lists all the Business on the server and their vital stats such as share price.
+* _/se bsbuy [OwnerName] {Number}_ buys the specified number of shares of the specified business
+* _/se bssell [OwnerName] {Number}_ sells the specified number of shares of the specified business. 
 
 ### General Commands
 * /se price - Lists prices of actions
-* se bslist - Lists all registered business on the server
+* /se bslist - Lists all registered business on the server
 * /se  cb <PlayerName> = Checks if a player has a Business License
 * /se rst - Resets your Economy Stuffs (Like Everything money related)
 * /se cs - Checks your Business supply level and displays stats
