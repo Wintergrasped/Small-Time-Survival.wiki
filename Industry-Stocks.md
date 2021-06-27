@@ -13,6 +13,6 @@ Note: These price changes are very minor and may not be reflected in prices all 
 
 ## Commands
 
-_/stocks_ - Lists all the Prices
-_/stocks buy <Industry> <Number Of Shares>_ - Buys X Ammount fo Shares in the Specified Industry
-_/stocks sell <Industry> <Number Of Shares>_ - Sell s X Number of shares in the specified industry
+* _/stocks_ - Lists all the Prices
+* _/stocks buy <Industry> <Number Of Shares>_ - Buys X Ammount fo Shares in the Specified Industry
+* _/stocks sell <Industry> <Number Of Shares>_ - Sell s X Number of shares in the specified industry
