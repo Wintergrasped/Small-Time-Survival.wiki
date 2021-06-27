@@ -1,6 +1,6 @@
 ## Getting an Apartment
 First Off _**WE DO NOT USE /bal**_
-To get your balance do /bl the stock commands are listed below;
+To get your balance do _/bl_ the stock commands are listed below;
 _/stock_ - Is the Generic Stock market
 _/stocks_- Is to the Industry stocks
 _/se bal_ - shows your player stocks balance
