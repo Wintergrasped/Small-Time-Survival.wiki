@@ -1,10 +1,10 @@
 ## Getting an Apartment
 First Off _**WE DO NOT USE /bal**_
 To get your balance do _/bl_ the stock commands are listed below;
-_/stock_ - Is the Generic Stock market
-_/stocks_- Is to the Industry stocks
-_/se bal_ - shows your player stocks balance
-_/psp _- shows the player stock price
+* _/stock_ - Is the Generic Stock market
+* _/stocks_ - Is to the Industry stocks
+* _/se bal_ - shows your player stocks balance
+* _/psp_ - shows the player stock price
 
 To get started on our Server you will want to find a cheap apartment for rent. Alot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/ccs <Name>_ to check a players credit) as renting an apartment adds to your payment History. 
 
