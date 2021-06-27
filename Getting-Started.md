@@ -1,6 +1,10 @@
 ## Getting an Apartment
 To get started on our Server you will want to find a cheap apartment for rent. Alot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/ccs <Name>_ to check a players credit) as renting an apartment adds to your payment History. 
 
+## Public Mine
+You can mine in the public mine without having to buy property. to get to the public mine do _/pmine_ and to get perms to use the public mine do _/mine_
+You can then sell the ores you mine at the Shops near spawn to generate some income to start buying stocks orproperty
+
 ## Getting a source of Income
 You will then want to either look at the different stock markets and try to start making profitable investments or Try to get a job from another player. Check out the Industry Stocks by doing _/markets_ . To check the Player Stocks price do _/psp_ . You earn Player Stocks every so often for play time so check your Player Stocks balance often with _/se bal_ . It is up to you when / if you want to see or hold these the Player stocks price is based on the player activity on the server (Price increases with more players and decreases with less). 
 
