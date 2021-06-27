@@ -5,6 +5,8 @@ To get your balance do _/bl_ the stock commands are listed below;
 * _/stocks_ - Is to the Industry stocks
 * _/se bal_ - shows your player stocks balance
 * _/psp_ - shows the player stock price
+* _/psh_ - shows the help for the Econ Plugin
+* _/start_ - shows basic info and commands
 
 To get started on our Server you will want to find a cheap apartment for rent. Alot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/ccs <Name>_ to check a players credit) as renting an apartment adds to your payment History. 
 
