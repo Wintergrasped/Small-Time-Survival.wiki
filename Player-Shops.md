@@ -9,5 +9,6 @@ The format for a shop sign is as follows.
 * Line 4: ITEM NAME
 To get an items name do _/seco item_
 
-##Deposit Items to your shops Inventory
+
+## Deposit Items to your shops Inventory
 To deposit items into your shops inventory do _/seco addstock <Shop ID>_ while holding The item stack you want to add.
