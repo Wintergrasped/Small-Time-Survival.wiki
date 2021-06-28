@@ -1,3 +1,7 @@
+## The Basics
+First off Keep Inventory is turned on for the server. At spawn you will regen health and hunger.
+
+
 ## Getting an Apartment
 First Off _**WE DO NOT USE /bal**_
 To get your balance do _/bl_ the stock commands are listed below;
