@@ -1,5 +1,5 @@
 ## Creating a Shop
-To create a shop you need to register as a shop. This costs $1,000 To register as a shop do _/seco rs_ This will create and give you your Shop ID. **DO NOT LOSE THIS** as of RN there is no way to recover it. You use this hop ID to create your Shop signs.
+To create a shop you need to register as a shop. This costs $1,000 To register as a shop do _/seco rs_ This will create and give you your Shop ID. **DO NOT LOSE THIS** as of RN there is no way to recover it. You use this shop ID to create your Shop signs.
 
 ## Creating A Shop Sign
 The format for a shop sign is as follows.
