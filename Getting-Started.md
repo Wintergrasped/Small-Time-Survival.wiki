@@ -1,5 +1,7 @@
 ## The Basics
 First off Keep Inventory is turned on for the server. At spawn you will regen health and hunger.
+Every 30 Minutes of play time your Earn 1 Player Stock and $100(You only earn $100 if you do no have a job)
+You also Earn Generic stocks at random intervals
 
 
 ## Getting an Apartment
