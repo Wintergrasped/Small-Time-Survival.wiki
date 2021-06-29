@@ -54,8 +54,8 @@ Once you start a business you start to branch off from just Property tax. Owning
 For you warehouses and factories The tax for each warehouse and factory is 2% of the price you paid for them.
 
 ## Capital Gains Tax
-Once you start turning bigger profits on your business you will begin paying Capital Gains Tax. The tax brackets are as Followed
-* 10,000 - 100,000 -- 1.4%
-* 100,001 - 500,000 -- 2%
-* 500,001 - 900,000 -- 3%
-* 900,001+ -- 4%
+Once you start turning bigger profits on your business you will begin paying Capital Gains Tax. The tax brackets are as Followed. Your tax bracket is based off of your business profits.
+* $10,000 - $100,000 -- 1.4%
+* $100,001 - $500,000 -- 2%
+* $500,001 - $900,000 -- 3%
+* $900,001+ -- 4%
