@@ -2,7 +2,7 @@
 We have a completely custom Business system that can be kinda Complex. to get started you will need the $100,000 to buy your business license. Once you get your business license you need to set your Industry. Your Industry sets what your business is based on.
 
 ## Industries
-We currently have 3 Industries Mining, Timber and Redstone. Currently these only Effect what materials you can turn in for Business supplies.
+We currently have 3 Industries Mining, Logging and Farming. Currently these only Effect what materials you can turn in for Business supplies.
 
 ## Business Supplies System
 Your Business uses Supplies to maintain operations and to earn you money. If your business runs out of Supplies you essentially have to "LayOff Employees" so you get fined $250,000 for running out of supplies.
@@ -25,14 +25,14 @@ Items that can Be Turned in for supplies and their values are listed below.
 * _Emerald_ - 15 Supplies
 * Redstone - 1 Supplies
 
-**Timber Industry:**
+**Logging Industry:**
 * _Logs All Types_ - 1 Supplies
 
-**Redstone Industry:**
-* _Redstone_ - 2 Supplies
-* _Redstone Torch_ - 2 Supplies
-* _Redstone Repeater_ - 3 Supplies
-* _Redstone Lamp_ - 5 Supplies
+**Farming Industry:**
+* _Wheat_ - 1 Supplies
+* _Carrots_ - 1 Supplies
+* _Golden Carrots_ - 4 Supplies
+* More to Be added Soon.
 
 ## Employees:
 you can hire employees buy doing _/ps sv hire_ hiring an employee costs $10,000 every employee makes your Business use 1.25 more Supplies per pay cycle. Employees have stats that can change over time so you have to monitor your employees to make sure they are still all profiting. to verify an Employee is profitable do _/ps sv employee list_ this lists your employees stats Revenue is the total the employee is bringing in and Salary is what you are paying that employee to make that Revenue. An employees profit is figured by_ Revenue - Salary = profit_ a positive number is profit a negative number is an employee that is costing your business money. To fire and employee just simply do _/ps sv fire {Employee ID}_
@@ -40,4 +40,11 @@ you can hire employees buy doing _/ps sv hire_ hiring an employee costs $10,000 
 ## Corporations
 After you have grown your business enough(20 Employees) You will have to upgrade your Business License to a Corporation License this costs $1,000 000 and allows you to Hire an unlimited number of employee's.
 Corporations are still under development and will have more add festures soon.
+
+## Warehouses
+Warehouses allow your Business to store more supplies. Warehouses cost $1,000,000 and allow you to hire 10 additional Employees and allow you to store 500 more Supplies. The benefits of warehouses stack indefinitely. Buying a warehouse will spawn a warehouse right in front of you. to plan the spawning of your warehouse do _/warp warehouse_ to see the model. The polished granite in front marks how it spawns relative to you. To buy a warehouse do _/buywarehouse_
+
+## Factories
+Factories allow your Business to hire more employees. Factories cost $10,000,000 and allow you to hire 50 additional Employees. The benefits of Factories stack indefinitely. Buying a Factory will spawn a factory right in front of you. to plan the spawning of your factory do _/warp factory_ to see the model. The polished granite in front marks how it spawns relative to you. To buy a factory do _/buyfactory_
+
 
