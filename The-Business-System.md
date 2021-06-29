@@ -47,4 +47,15 @@ Warehouses allow your Business to store more supplies. Warehouses cost $1,000,00
 ## Factories
 Factories allow your Business to hire more employees. Factories cost $10,000,000 and allow you to hire 50 additional Employees. The benefits of Factories stack indefinitely. Buying a Factory will spawn a factory right in front of you. to plan the spawning of your factory do _/warp factory_ to see the model. The polished granite in front marks how it spawns relative to you. To buy a factory do _/buyfactory_
 
+# Taxes
+Once you start a business you start to branch off from just Property tax. Owning a business makes you apply to both Commercial Tax brackets and Commercial Taxes. First Off Businesses pay property tax on all land owned by the Business owner. The tax rate for a business is 2.5% of property value. Your property value is updated every pay cycle and you are taxed based off of the new value. On top of the Value tax you pay  
 
+## Commercial Property tax 
+For you warehouses and factories The tax for each warehouse and factory is 2% of the price you paid for them.
+
+## Capital Gains Tax
+Once you start turning bigger profits on your business you will begin paying Capital Gains Tax. The tax brackets are as Followed
+* 10,000 - 100,000 -- 1.4%
+* 100,001 - 500,000 -- 2%
+* 500,001 - 900,000 -- 3%
+* 900,001+ -- 4%
