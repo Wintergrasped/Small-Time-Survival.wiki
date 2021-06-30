@@ -7,7 +7,7 @@ This wiki will walk you through using our fully custom economy features.
 Small time survival has 4 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/psh_ in-game
 
 ## Player Stocks
-The PlayerStocks are essentialy the Server stock market Player Activity on the server is what effects the price of PlayerStocks.
+The PlayerStocks are essentially the Server stock market Player Activity on the server is what effects the price of PlayerStocks.
 
 ### PlayerStock Commands
 * _/psp_ - Shows the current price per share.
@@ -48,9 +48,9 @@ Business stocks are a way for you to invest in other players Business. When you 
 * /se sv hire - Hires a virtual employee
 * /se sv fire <ID> - Fires a specified Virtual Employee
 * /se sv employee list - Lists your Employees
-* /se roll - Roll the dice for the price and see if you win (UpTo 50x your money)
-* /se sell <Ammount> - Sells specified number of PlayerStocks
-* /psh - Displayes Help List for PlayerStocks
+* /se roll - Roll the dice for the price and see if you win (Up to 50x your money)
+* /se sell <Amount> - Sells specified number of PlayerStocks
+* /psh - Displays Help List for PlayerStocks
 
 
 
