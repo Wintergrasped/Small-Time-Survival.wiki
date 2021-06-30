@@ -6,4 +6,4 @@ Generic Stocks are a stock market thats price is moved by market activity Factor
 * _/stock count_ - Shows how many Stock shares you have
 * _/stock buy <Amount>_ - Buys the SPecified Number Of Shares
 * _/stock sell <Amount>_ - Sells the SPecified Number Of Shares
-*  /stock give <PlayerName> <Amount> - Gives the specified player some/all of your stocks
+* _/stock give_ <PlayerName> <Amount> - Gives the specified player some/all of your stocks
