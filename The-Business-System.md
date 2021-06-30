@@ -1,14 +1,14 @@
 # Introduction
-We have a completely custom Business system that can be kinda Complex. to get started you will need the $100,000 to buy your business license. Once you get your business license you need to set your Industry. Your Industry sets what your business is based on.
+We have a completely custom Business system that can be kind of Complex. to get started you will need the $100,000 to buy your business license. Once you get your business license you need to set your Industry. Your Industry sets what your business is based on.
 
 ## Industries
 We currently have 3 Industries Mining, Logging and Farming. Currently these only Effect what materials you can turn in for Business supplies.
 
 ## Business Supplies System
-Your Business uses Supplies to maintain operations and to earn you money. If your business runs out of Supplies you essentially have to "LayOff Employees" so you get fined $250,000 for running out of supplies.
+Your Business uses Supplies to maintain operations and to earn you money. If your business runs out of Supplies you essentially have to "Layoff Employees" so you get fined $250,000 for running out of supplies.
 
 ### How to add Business Supplies
-To add Supplies to your business you need to hold an item that you can turn in for Supplies (Find the Table Below) and type _/ps dbs {Ammount}_ this will deposit those items into your business as supplies.
+To add Supplies to your business you need to hold an item that you can turn in for Supplies (Find the Table Below) and type _/ps dbs {Amount}_ this will deposit those items into your business as supplies.
 
 ### How to check Business Supplies
 You can check both how much Business supplies you use per PayCycle (30Minutes) and how many Supplies you currently have in stock by doing _/ps cs_
@@ -39,7 +39,7 @@ you can hire employees buy doing _/ps sv hire_ hiring an employee costs $10,000 
 
 ## Corporations
 After you have grown your business enough(20 Employees) You will have to upgrade your Business License to a Corporation License this costs $1,000 000 and allows you to Hire an unlimited number of employee's.
-Corporations are still under development and will have more add festures soon.
+Corporations are still under development and will have more add features soon.
 
 ## Warehouses
 Warehouses allow your Business to store more supplies. Warehouses cost $1,000,000 and allow you to hire 10 additional Employees and allow you to store 500 more Supplies. The benefits of warehouses stack indefinitely. Buying a warehouse will spawn a warehouse right in front of you. to plan the spawning of your warehouse do _/warp warehouse_ to see the model. The polished granite in front marks how it spawns relative to you. To buy a warehouse do _/buywarehouse_
