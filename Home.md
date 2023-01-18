@@ -18,6 +18,13 @@ Ultimately, your goal is to defeat the Black Hand, restore order to Secovia's ec
 
 # The Stock Markets
 
+Industry Stocks: The industry stocks in SecoMC are a reflection of the players' activity in different industries such as mining, farming, and manufacturing. As players harvest and sell resources and items, the demand for these industries increases, driving up the value of the corresponding industry stocks.
+
+Business Stocks: The business stocks in SecoMC are a way for players to invest in other players' businesses. By buying shares in a player-run business, investors can share in the profits and success of that business. As the business grows and expands, the value of the business stocks increases.
+
+Player Stocks: The player stocks in SecoMC are a unique and innovative way for players to invest in the community. These stocks are based on the combined play time of all players on the server. As more players log on and play, the demand for player stocks increases, driving up their value. But if player activity on the server decreases, the value of player stocks decreases as well.
+
+
 Small time survival has 4 main stock markets open to players both PlayerStocks and Business Stocks. To get a list of commands to use our custom economy you can do _/psh_ in-game
 
 ## Player Stocks
