@@ -1,6 +1,21 @@
 Welcome to the Small-Time-Survival wiki! 
 
-This wiki will walk you through using our fully custom economy features.
+This wiki will walk you through using our fully custom economy features and the storyline behind it all.
+
+# The Story
+The SecoMC server is set in a land called Secovia, a once-prosperous kingdom that has fallen on hard times. The kingdom's economy was built on mining and agriculture, but as resources became scarce, the kingdom's economy began to decline. In an effort to revive the economy, the king created a stock market, where players could invest in various companies and industries in the hopes of turning a profit.
+
+However, not all is well in Secovia. A group of corrupt traders and politicians, known as the "Black Hand," have been manipulating the stock market for their own gain. They have been buying up companies and industries, driving prices up and leaving many players broke.
+
+As a player, you have joined SecoMC and have heard about this corrupt group. You have been tasked by a group of resistance to uncover the truth about the Black Hand and put a stop to their illegal activities.
+
+To do this, you will have to build your own properties, manage your own businesses, and invest in the stock market. Along the way, you will have to overcome challenges and obstacles put in place by the Black Hand. As you progress through the story, you will encounter NPCs and characters who will help you in your quest, such as a stock market expert, a property developer and a detective.
+
+As you progress through the story, you will have to complete different levels of difficulty and different rewards will be granted upon completion of different stages of the story.
+
+Ultimately, your goal is to defeat the Black Hand, restore order to Secovia's economy, and bring prosperity back to the kingdom.
+thoughts?
+
 
 # The Stock Markets
 
