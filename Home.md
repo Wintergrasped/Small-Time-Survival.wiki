@@ -14,7 +14,6 @@ To do this, you will have to build your own properties, manage your own business
 As you progress through the story, you will have to complete different levels of difficulty and different rewards will be granted upon completion of different stages of the story.
 
 Ultimately, your goal is to defeat the Black Hand, restore order to Secovia's economy, and bring prosperity back to the kingdom.
-thoughts?
 
 
 # The Stock Markets
