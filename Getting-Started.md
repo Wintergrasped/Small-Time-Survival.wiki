@@ -3,6 +3,9 @@ First off Keep Inventory is turned on for the server. At spawn you will regen he
 Every 30 Minutes of play time your Earn 1 Player Stock and $100(You only earn $100 if you do no have a job)
 You also Earn Generic stocks at random intervals
 
+## Everyday Commands
+You will find yourself using many commands on this server and a daily basis one of the most common ones is _/se dv_ that votes for day. If more than 50% of the players online vote for day the time will be set to day.
+
 
 ## Getting an Apartment
 First Off _**WE DO NOT USE /bal**_
