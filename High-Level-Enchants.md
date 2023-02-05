@@ -1,0 +1,2 @@
+# High Level Enchanted Books
+To apply enchanted books that are higher level than available in normal minecraft the Anvil will not allow you to apply them. To apply these books to somthing you will need to put the book in your off hand and then the item you wish to apply it to in your main hand. Then you will issue the command _/se combine_ this will take 25 levels and apply the enchant from the book to the item in your main hand this will also remove the book from your inventory
