@@ -1,6 +1,7 @@
 If you are a player none of the commands on this page Apply to you
 
 ## /quest
+
 * Step 1 do _/quest create <QuestID>_
 * Step 2 add an Objective by doing _/quest addObj <QuestID> Bring <Quantity> <Item_Name>_
 * Step 3 Set your Reward by doing _/quest setReward <QuestID> <Reward in $>_
