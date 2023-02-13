@@ -3,7 +3,7 @@ If you are a player none of the commands on this page Apply to you
 ## /quest
 
 * Step 1 do _/quest create <QuestID>_
-* Step 2 add an Objective by doing _/quest addObj <Quest_ID> Bring <Quantity> <Item_Name>_
+* Step 2 add an Objective by doing _/quest addObj <Quest_ID> Bring <Item_Quantity> <Item_Name>_
 * Step 3 Set your Reward by doing _/quest setReward <Quest_ID> <Reward in $>_
 * Step 4 Find a place to spawn your new NPC for Begining / End and do _/quest createNPC <Name> <Title>_
 * Step 5 Set that new NPC as Your Quests NPC with _/quest setNPC <NPC_Name> <Quest_ID>_
