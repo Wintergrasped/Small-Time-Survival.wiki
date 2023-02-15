@@ -1,5 +1,5 @@
 # Classes
-There are three Primary class types on the server each with their own Skills and Abilities.
+There are three Primary class types on the server each with their own Skills and Abilities. You set your class by doing /setclass <Class>
 
 ## Damage
 The damage class is responsible for dealing the high damage required to down the strong raids bosses. The damage class can use Special Infused Weapons to gain effects and damage buffs to farther increase damage dealt.
