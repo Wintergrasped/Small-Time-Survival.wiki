@@ -15,7 +15,7 @@ Intellect increases your crit chance and amount. Max crit and crit chance is mul
 
 ### Haste
 On Tools haste gives you Mining speed with a time of 1 tick per point of haste Multiplied by the Total Haste on all you Armor and Tool. 
-On a weapon or armor in a combat Situation Haste gives you an Attack Speed and Damage bonus calculated by the Total amount of Haste on you Armor and Weapon. _Note: Damage Bonus is not as Strong as the Strength Damage Bonus_
+On a weapon or armor in a combat Situation Haste gives you an Attack Speed and Damage bonus calculated by the Total amount of Haste on your Armor and Weapon. _Note: Damage Bonus is not as Strong as the Strength Damage Bonus_
 
 ### Armus
 Armus gives a damage reduction and chance of Temporary Invincibility the Damage reduction and chance of Invincibility is multiplied by the Total amount of Armus on your Armor and weapons
