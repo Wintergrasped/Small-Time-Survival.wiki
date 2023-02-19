@@ -11,7 +11,7 @@ Strength gives you a damage bonus. This damage bonus is Multiplied by the Total 
 Regen gives you regeneration for a certain time. The time is 1 tick per point of Regen on all of your Armor and Weapon
 
 ### Intellect
-Intellect increases your crit chance and amount. Max crit and crit chance is multiplied by the Total amount of Intellect on you Armor and Weapon
+Intellect increases your crit chance and amount. Max crit and crit chance is multiplied by the Total amount of Intellect on your Armor and Weapon
 
 ### Haste
 On Tools haste gives you Mining speed with a time of 1 tick per point of haste Multiplied by the Total Haste on all you Armor and Tool
