@@ -1,0 +1,2 @@
+# Mob Levels
+Mobs increase in level and difficulty the farther you go from spawn. There is a "Safe Zone" that covers a 400 block radius around city limits were mobs are completely default difficulty. Outside of the safe zone mobs will get progressively harder the farther out you are.
