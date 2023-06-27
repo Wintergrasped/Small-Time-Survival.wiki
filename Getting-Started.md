@@ -10,6 +10,7 @@ You will find yourself using many commands on this server and a daily basis one 
 ## Getting an Apartment
 First Off _**WE DO NOT USE /bal**_
 To get your balance do _/bl_ the stock commands are listed below;
+*_/markets_ - Will bring up the stock market menu
 * _/stock_ - Is the Generic Stock market
 * _/stocks_ - Is to the Industry stocks
 * _/se bal_ - shows your player stocks balance
@@ -20,7 +21,7 @@ To get your balance do _/bl_ the stock commands are listed below;
 To get started on our Server you will want to find a cheap apartment for rent or head outside of the City Limits. A lot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/ccs <Name>_ to check a players credit) as renting an apartment adds to your payment History. 
 
 ## City Limits
-City limits expands a 2,000 block radius around spawn. You can not build in City Limits unless you own or rent the land. These limits will never be expanded so if you choose to live outside of the city limits you don't have to worry about the city engulfing you. You cna freely build and mine outside of city limits except for Businesses can not use Un-Owned land outside of city limits as Commercial properties (The system will not recognize these properties)
+City limits expands a 2,000 block radius around spawn. You can not build in City Limits unless you own or rent the land. These limits will never be expanded so if you choose to live outside of the city limits you don't have to worry about the city engulfing you. You can freely build and mine outside of city limits except for Businesses can not use Un-Owned land outside of city limits as Commercial properties (The system will not recognize these properties) to quickly leave city limits you can use _/se rtp_ to be teleported to a random location in the "Safe Zone" around City Limits.
 
 ## Getting a source of Income
 You will then want to either look at the different stock markets and try to start making profitable investments or Try to get a job from another player. Check out the Industry Stocks by doing _/markets_ . To check the Player Stocks price do _/psp_ . You earn Player Stocks every so often for play time so check your Player Stocks balance often with _/se bal_ . It is up to you when / if you want to sell or hold these the Player stocks price is based on the player activity on the server (Price increases with more players and decreases with less). 
