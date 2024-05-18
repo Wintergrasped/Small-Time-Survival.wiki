@@ -10,6 +10,7 @@ You will find yourself using many commands on this server and a daily basis one 
 ## Getting started
 First Off _**WE DO NOT USE /bal**_
 To get your balance do _/bl_ the stock commands are listed below;
+
 *_/markets_ - Will bring up the stock market menu
 * _/stocks_ - Is to the Industry stocks
 * _/se bal_ - shows your player stocks balance
