@@ -58,15 +58,8 @@ Business stocks are a way for you to invest in other players Business. When you 
 * /se dv - Votes for day
 * /se nv - Votes for night
 * /se wv - Votes for sunny weather
-* /se bsbuy <Ammount> - Buys specified Number of shares in a players Business
-* /se bssell <Ammount> - Sells specified number of shares of a players Business
 * /se bal - Displays your shares and their value
 * /se who - Tells you who made this plugin
-* /se sv business - Buys a Business License
-* /se sv corp - Upgrades your business license to a Corporation License
-* /se sv hire - Hires a virtual employee
-* /se sv fire <ID> - Fires a specified Virtual Employee
-* /se sv employee list - Lists your Employees
 * /se roll - Roll the dice for the price and see if you win (Up to 50x your money)
 * /se sell <Amount> - Sells specified number of PlayerStocks
 * /psh - Displays Help List for PlayerStocks
