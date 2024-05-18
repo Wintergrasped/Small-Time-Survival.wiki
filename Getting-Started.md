@@ -17,7 +17,7 @@ To get your balance do _/bl_ the stock commands are listed below;
 * _/psh_ - shows the help for the Econ Plugin
 * _/start_ - shows basic info and commands
 
-To get started on our Server you will want to find a cheap apartment for rent or head outside of the City Limits. A lot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/ccs <Name>_ to check a players credit) as renting an apartment adds to your payment History. 
+To get started on our Server you will want to find a cheap apartment for rent or head outside of the City Limits. A lot of players have apartments for rent near spawn most are priced so that new players can afford them. You can use this apartment to build your credit(_/cccheck_ to check a players credit) as renting an apartment adds to your payment History. 
 
 ## City Limits
 City limits expands a 2,000 block radius around spawn. You can not build in City Limits unless you own or rent the land. These limits will never be expanded so if you choose to live outside of the city limits you don't have to worry about the city engulfing you. You can freely build and mine outside of city limits except for Businesses can not use Un-Owned land outside of city limits as Commercial properties (The system will not recognize these properties) to quickly leave city limits you can use _/se rtp_ to be teleported to a random location in the "Safe Zone" around City Limits.
