@@ -37,7 +37,7 @@ The PlayerStocks are essentially the Server stock market Player Activity on the 
 * _/se bal_ - Shows your PlayerStock balance and its value.
 
 ## Business Stocks
-Business stocks are a way for you to invest in other players Business. When you buy stock shares the business gets the added revenue and you get a Small cut of the Business profits.
+Business stocks are your way of investing in another player. Whether they be your boss and you want more money, or they're an up and coming business who you think will boom. Stocks are the way to invest. There is some pay back from the stocks, so long as the business is doing well. The price of the stocks goes up and down with how well the business is doing, make sure you keep an eye on the price. Just remember, the more stocks you have, the more invested you are into helping that player. 
 
 ### Business Stock Commands
 
